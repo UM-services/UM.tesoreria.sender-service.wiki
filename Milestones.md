@@ -132,3 +132,10 @@ Implementar un sistema robusto para el envío y procesamiento de recibos electr�
 
 ---
 
+## Keep project dependencies updated
+**Estado:** open
+
+**Descripción:** Sin descripción
+
+---
+
