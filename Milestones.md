@@ -139,3 +139,10 @@ Implementar un sistema robusto para el envío y procesamiento de recibos electr�
 
 ---
 
+## Chequeras
+**Estado:** open
+
+**Descripción:** Sin descripción
+
+---
+
