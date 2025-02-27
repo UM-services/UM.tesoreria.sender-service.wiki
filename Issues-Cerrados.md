@@ -1,5 +1,101 @@
 # Issues Cerrados - Servicio de Envío
 
+## #45: feat(chequera): implementar modo testing y mejorar logging
+**Creado:** 2025-02-27T22:37:10+00:00
+**Cerrado:** 2025-02-27T22:38:01+00:00
+
+**Milestone:** Chequeras
+
+**Labels:** bug, enhancement
+
+* feat(config): agregar variable app.testing en bootstrap.yml
+* feat(service): implementar redirección de emails en modo testing
+* refactor(logging): extraer métodos de logging en ChequeraService
+* refactor(logging): mejorar formato y claridad de logs JSON
+* refactor(logging): estandarizar mensajes de error
+* feat(validation): agregar verificación de cuotas para imprimir
+* style(logging): mejorar formato de JsonMapper
+* docs(logging): actualizar mensajes de debug
+
+Los cambios mejoran el sistema de chequeras:
+- Nuevo modo testing para desarrollo seguro
+- Logging detallado de operaciones críticas
+- Mejor manejo de errores en JSON
+- Validaciones adicionales de cuotas
+- Formato consistente en logs
+- Redirección segura de emails en testing
+
+La implementación facilita el desarrollo y debugging del servicio de chequeras, permitiendo pruebas
+seguras sin envío de emails a producción.
+
+Closes #44
+
+---
+
+## #44: Mejoras en logging y modo testing para chequeras
+**Creado:** 2025-02-27T22:33:09+00:00
+**Cerrado:** 2025-02-27T22:38:03+00:00
+
+**Milestone:** Chequeras
+
+**Labels:** bug, enhancement
+
+# Mejoras en logging y modo testing para chequeras
+
+## Descripción
+Se requiere mejorar el sistema de logging para el servicio de chequeras y agregar un modo de testing para facilitar el desarrollo y pruebas.
+
+## Cambios necesarios
+
+### Logging
+1. Mejoras en ChequeraService
+   - Logging detallado de parámetros
+   - Métodos específicos para logging de objetos
+   - Mensajes de error más descriptivos
+
+2. Mejoras en FormulariosToPdfService
+   - Formato consistente en logs
+   - Mejor manejo de errores en JSON
+   - Logging de estados de procesamiento
+
+### Modo Testing
+1. Nueva configuración
+   - Variable `app.testing` en bootstrap.yml
+   - Manejo de emails de prueba
+   - Redirección de correos en modo testing
+
+### Validaciones
+1. Verificaciones adicionales
+   - Validación de cuotas para imprimir
+   - Mensajes de error específicos
+   - Control de estados
+
+## Beneficios esperados
+- Mejor debugging
+- Facilidad para testing
+- Logs más claros
+- Manejo seguro de emails
+
+## Tipo de cambio
+- [x] Mejora de logging
+- [x] Nueva funcionalidad (testing)
+- [x] Optimización
+- [ ] Breaking change
+
+## Checklist
+- [ ] Pruebas en modo testing
+- [ ] Verificación de logs
+- [ ] Documentación actualizada
+- [ ] Review de seguridad
+
+## Métricas a monitorear
+- Cantidad de logs generados
+- Errores en procesamiento
+- Emails enviados en testing
+- Tiempo de procesamiento
+
+---
+
 ## #43: docs(readme): actualizar documentación y versiones del proyecto
 **Creado:** 2025-02-21T22:55:43+00:00
 **Cerrado:** 2025-02-21T22:55:56+00:00
